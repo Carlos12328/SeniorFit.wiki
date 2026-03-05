@@ -1,0 +1,1 @@
+Auxiliar familiares no acompanhamento das atividades físicas realizadas por um idoso, permitindo o registro e a visualização da frequência de exercícios, contribuindo para a manutenção da saúde e mobilidade.
