@@ -1,0 +1,5 @@
+- Permitir o registro de atividades físicas realizadas pelo idoso.
+- Registrar data e duração das atividades.
+- Permitir a visualização do histórico de atividades realizadas.
+- Possibilitar o acompanhamento da frequência semanal de exercícios.
+- Permitir que administradores gerenciem os usuários responsáveis pelo acompanhamento.
