@@ -44,3 +44,8 @@ A frequência de atividades físicas pode ser identificada a partir do históric
 
 Cada idoso deve possuir pelo menos um responsável encarregado de gerenciar os acessos dos acompanhantes ao acompanhamento das atividades.
 
+---
+
+###RN09 - Registro de data
+
+O registro de uma atividade deve corresponder à data em que a atividade foi realizada, não sendo permitido registrar atividades em datas futuras.
