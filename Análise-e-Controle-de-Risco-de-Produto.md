@@ -190,6 +190,3 @@ pie showData
 | Performance e cache | MF02, MF10, MF12, MF24 | Otimização e invalidação |
 | UX e formulários | MF07, MF23 | Ambiguidade na coleta de dados |
 | Integridade referencial | MF08, MF09 | Constraints do banco |
-
-[Análise-e-Controle-de-Risco-de-Produto (1).md](https://github.com/user-attachments/files/28310933/Analise-e-Controle-de-Risco-de-Produto.1.md)
-[Análise-e-Controle-de-Risco-de-Produto (1).md](https://github.com/user-attachments/files/28310933/Analise-e-Controle-de-Risco-de-Produto.1.md)
